@@ -10,8 +10,7 @@ around the rules you choose.
 **[Download the latest release](https://github.com/denes-vago/Dune-II-Resurrection-Releases/releases/latest)**
 · [All releases and version history](https://github.com/denes-vago/Dune-II-Resurrection-Releases/releases)
 
-Available for **Windows, macOS, and Linux**. Every package includes its Java runtime;
-no separate Java installation is required.
+Available for **Windows, macOS, and Linux**.
 
 ![A desert battlefield in DUNE II: Resurrection](assets/screenshots/header.png)
 
@@ -99,9 +98,6 @@ or report bugs in [Issues](https://github.com/denes-vago/Dune-II-Resurrection-Re
 
 ## About the project
 
-Development began in 2012 as a hobby project. The game is written from scratch in Java,
-without an existing game engine, with the aim of preserving the feel of Dune II while adding
-modern controls and new ways to play.
+Development began in 2012 as a hobby project. The game is written from scratch with the aim of preserving the feel of Dune II while adding modern controls and new ways to play.
 
-DUNE II: Resurrection is an **unofficial fan-made project**. It is not affiliated with or endorsed
-by the owners of the Dune franchise.
+DUNE II: Resurrection is an **unofficial fan-made project**. It is not affiliated with or endorsed by the owners of the Dune franchise.
