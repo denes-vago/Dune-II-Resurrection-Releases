@@ -31,8 +31,8 @@ openssl dgst -sha256 \
   <package>
 ```
 
-Compare the certificate SHA-256 fingerprint with the fingerprint recorded below and published in
-the source repository:
+Compare the certificate SHA-256 fingerprint with the fingerprint recorded below and published on
+the [public project page](https://github.com/denes-vago/Dune-II-Resurrection-Releases):
 
 ```text
 96:0C:C7:80:33:D0:DB:20:B1:61:95:61:AB:DB:F1:FA:36:BA:DB:5E:52:FB:D9:F1:C7:80:CB:F2:3A:C0:D7:AA
