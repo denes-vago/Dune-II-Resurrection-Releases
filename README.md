@@ -4,9 +4,6 @@
 with high-resolution windowed and fullscreen modes, modern controls, advanced AI, multiplayer,
 and an integrated scenario editor.
 
-**[Download the latest release](https://github.com/denes-vago/Dune-II-Resurrection-Releases/releases/latest)**
-· [All releases and version history](https://github.com/denes-vago/Dune-II-Resurrection-Releases/releases)
-
 Available for **Windows, macOS, and Linux**.
 
 ## Features
