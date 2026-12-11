@@ -65,8 +65,8 @@ User data is stored outside the installed application directory:
 </p>
 
 <p>
-  <a href="assets/screenshots/editor.png"><img src="assets/screenshots/editor.png" alt="Scenario editor" width="49%"></a>
   <a href="assets/screenshots/lobby.png"><img src="assets/screenshots/lobby.png" alt="Multiplayer lobby" width="49%"></a>
+  <a href="assets/screenshots/editor.png"><img src="assets/screenshots/editor.png" alt="Scenario editor" width="49%"></a>
 </p>
 
 ## Verify a download
