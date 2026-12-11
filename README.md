@@ -62,22 +62,17 @@ User data is stored outside the installed application directory:
 
 ## Screenshots
 
-Click a screenshot to view it at full size.
-
-| Original campaign | Build your stronghold |
+| [![House selection](assets/screenshots/benegesserit.png)](assets/screenshots/benegesserit.png) | [![Base building](assets/screenshots/peace.png)](assets/screenshots/peace.png) |
 | :---: | :---: |
-| [![House Atreides advisor presenting the campaign selection](assets/screenshots/benegesserit.png)](assets/screenshots/benegesserit.png) | [![A developed desert base during a quiet construction phase](assets/screenshots/peace.png)](assets/screenshots/peace.png) |
-| Choose your House and conquer Arrakis. | Balance production, power, and spice. |
+| House selection | Base building |
 
-| Mission briefings | Tactical battle |
+| [![Mission briefing](assets/screenshots/mentat.png)](assets/screenshots/mentat.png) | [![Battle](assets/screenshots/battle.png)](assets/screenshots/battle.png) |
 | :---: | :---: |
-| [![Harkonnen Mentat delivering a late-campaign mission briefing](assets/screenshots/mentat.png)](assets/screenshots/mentat.png) | [![Large armies fighting across a developed desert battlefield](assets/screenshots/battle.png)](assets/screenshots/battle.png) |
-| Campaign briefings and Mentat presentations. | Large formations collide across Arrakis. |
+| Mission briefing | Battle |
 
+| [![Scenario editor](assets/screenshots/editor.png)](assets/screenshots/editor.png) | [![Multiplayer lobby](assets/screenshots/lobby.png)](assets/screenshots/lobby.png) |
+| :---: | :---: |
 | Scenario editor | Multiplayer lobby |
-| :---: | :---: |
-| [![The integrated scenario editor showing terrain and structure tools](assets/screenshots/editor.png)](assets/screenshots/editor.png) | [![A multiplayer lobby with AI configuration and chat](assets/screenshots/lobby.png)](assets/screenshots/lobby.png) |
-| Build and package new battlefields. | Configure players, teams, AI, and rules. |
 
 ## Verify a download
 
