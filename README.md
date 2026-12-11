@@ -4,15 +4,10 @@
 with high-resolution windowed and fullscreen modes, modern controls, advanced AI, multiplayer,
 and an integrated scenario editor.
 
-Lead House Atreides, Harkonnen, or Ordos through the original campaign, or build a custom battle
-around the rules you choose.
-
 **[Download the latest release](https://github.com/denes-vago/Dune-II-Resurrection-Releases/releases/latest)**
 · [All releases and version history](https://github.com/denes-vago/Dune-II-Resurrection-Releases/releases)
 
 Available for **Windows, macOS, and Linux**.
-
-![A desert battlefield in DUNE II: Resurrection](assets/screenshots/header.png)
 
 ## Features
 
@@ -62,17 +57,20 @@ User data is stored outside the installed application directory:
 
 ## Screenshots
 
-| [![House selection](assets/screenshots/benegesserit.png)](assets/screenshots/benegesserit.png) | [![Base building](assets/screenshots/peace.png)](assets/screenshots/peace.png) |
-| :---: | :---: |
-| House selection | Base building |
+<p>
+  <a href="assets/screenshots/benegesserit.png"><img src="assets/screenshots/benegesserit.png" alt="House selection" width="49%"></a>
+  <a href="assets/screenshots/peace.png"><img src="assets/screenshots/peace.png" alt="Base building" width="49%"></a>
+</p>
 
-| [![Mission briefing](assets/screenshots/mentat.png)](assets/screenshots/mentat.png) | [![Battle](assets/screenshots/battle.png)](assets/screenshots/battle.png) |
-| :---: | :---: |
-| Mission briefing | Battle |
+<p>
+  <a href="assets/screenshots/mentat.png"><img src="assets/screenshots/mentat.png" alt="Mission briefing" width="49%"></a>
+  <a href="assets/screenshots/battle.png"><img src="assets/screenshots/battle.png" alt="Battle" width="49%"></a>
+</p>
 
-| [![Scenario editor](assets/screenshots/editor.png)](assets/screenshots/editor.png) | [![Multiplayer lobby](assets/screenshots/lobby.png)](assets/screenshots/lobby.png) |
-| :---: | :---: |
-| Scenario editor | Multiplayer lobby |
+<p>
+  <a href="assets/screenshots/editor.png"><img src="assets/screenshots/editor.png" alt="Scenario editor" width="49%"></a>
+  <a href="assets/screenshots/lobby.png"><img src="assets/screenshots/lobby.png" alt="Multiplayer lobby" width="49%"></a>
+</p>
 
 ## Verify a download
 
